@@ -139,6 +139,34 @@ var ChartColumn = createLucideIcon("chart-column", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var CircleAlert = createLucideIcon("circle-alert", [
+	["circle", {
+		cx: "12",
+		cy: "12",
+		r: "10",
+		key: "1mglay"
+	}],
+	["line", {
+		x1: "12",
+		x2: "12",
+		y1: "8",
+		y2: "12",
+		key: "1pkeuh"
+	}],
+	["line", {
+		x1: "12",
+		x2: "12.01",
+		y1: "16",
+		y2: "16",
+		key: "4dfq90"
+	}]
+]);
+/**
+* @license lucide-react v0.575.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var CircleCheck = createLucideIcon("circle-check", [["circle", {
 	cx: "12",
 	cy: "12",
@@ -752,6 +780,26 @@ var ListTodo = createLucideIcon("list-todo", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var LogIn = createLucideIcon("log-in", [
+	["path", {
+		d: "m10 17 5-5-5-5",
+		key: "1bsop3"
+	}],
+	["path", {
+		d: "M15 12H3",
+		key: "6jk70r"
+	}],
+	["path", {
+		d: "M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4",
+		key: "u53s6r"
+	}]
+]);
+/**
+* @license lucide-react v0.575.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var LogOut = createLucideIcon("log-out", [
 	["path", {
 		d: "m16 17 5-5-5-5",
@@ -1217,4 +1265,4 @@ var X = createLucideIcon("x", [["path", {
 	key: "d8bk6v"
 }]]);
 //#endregion
-export { EyeOff as A, Calendar as B, ListTodo as C, IdCard as D, KeyRound as E, ChevronsLeft as F, Bell as G, CalendarCheck as H, ChevronRight as I, UserRound as J, ArrowRight as K, ChevronLeft as L, Clock as M, ClipboardList as N, FileText as O, Circle as P, ChartColumn as Q, ChevronDown as R, LogOut as S, LayoutDashboard as T, Building2 as U, CalendarDays as V, Briefcase as W, SquareCheckBig as X, TriangleAlert as Y, CircleCheck as Z, Plus as _, Upload as a, Moon as b, Trash2 as c, Sunset as d, Sunrise as f, Search as g, Send as h, UserCheck as i, Download as j, Eye as k, TimerReset as l, Shield as m, Users as n, Trophy as o, Star as p, ArrowLeft as q, UserX as r, TrendingUp as s, X as t, Sun as u, Play as v, ListChecks as w, Menu as x, PlaneTakeoff as y, Check as z };
+export { CircleAlert as $, Eye as A, Check as B, LogIn as C, KeyRound as D, LayoutDashboard as E, Circle as F, Briefcase as G, CalendarDays as H, ChevronsLeft as I, ArrowLeft as J, Bell as K, ChevronRight as L, Download as M, Clock as N, IdCard as O, ClipboardList as P, CircleCheck as Q, ChevronLeft as R, LogOut as S, ListChecks as T, CalendarCheck as U, Calendar as V, Building2 as W, TriangleAlert as X, UserRound as Y, SquareCheckBig as Z, Plus as _, Upload as a, Moon as b, Trash2 as c, Sunset as d, ChartColumn as et, Sunrise as f, Search as g, Send as h, UserCheck as i, EyeOff as j, FileText as k, TimerReset as l, Shield as m, Users as n, Trophy as o, Star as p, ArrowRight as q, UserX as r, TrendingUp as s, X as t, Sun as u, Play as v, ListTodo as w, Menu as x, PlaneTakeoff as y, ChevronDown as z };
